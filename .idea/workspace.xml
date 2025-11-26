@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="796c8573-3430-4ed2-903b-cc739b52261e" name="Changes" comment="feat: instalacion de jwt y creacion de archivos">
+      <change afterPath="$PROJECT_DIR$/src/modules/api-key/dao/api-key.dao.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ormconfig.migration.ts" beforeDir="false" afterPath="$PROJECT_DIR$/ormconfig.migration.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config/configuration.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/configuration.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/app.e2e-spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/test/app.e2e-spec.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="feature/HU005-Auth-con-JWT+Refresh-Token-y-roles-desde-BD-Luan" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Quiro66&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kale-8/sprint-2.git&quot;,
+    &quot;accountId&quot;: &quot;1aa30029-036c-4e56-9dba-fadcb2b43f52&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="35QkT4OQdnJXgf7RJFPrDZEefBU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Node.js.typeorm.config.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/HU006-X-api-key-y-OAuth2-(Google)-Luan&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/quiro66/WebstormProjects/sprint-2&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;/home/quiro66/.nvm/versions/node/v24.11.0/bin/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;/home/quiro66/.nvm/versions/node/v24.11.0/bin/npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/quiro66/WebstormProjects/sprint-2/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/config" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-WS-252.28238.10" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="796c8573-3430-4ed2-903b-cc739b52261e" name="Changes" comment="" />
+      <created>1763049689886</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763049689886</updated>
+      <workItem from="1763049693766" duration="13086000" />
+      <workItem from="1763425757240" duration="441000" />
+      <workItem from="1763441608050" duration="6145000" />
+      <workItem from="1763483818387" duration="9234000" />
+      <workItem from="1763730900649" duration="7164000" />
+      <workItem from="1763929681215" duration="2097000" />
+    </task>
+    <task id="LOCAL-00001" summary="creacion de main">
+      <option name="closed" value="true" />
+      <created>1763052425799</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763052425799</updated>
+    </task>
+    <task id="LOCAL-00002" summary="creacion de proyecto">
+      <option name="closed" value="true" />
+      <created>1763053427251</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1763053427251</updated>
+    </task>
+    <task id="LOCAL-00003" summary="creacion de carpeta configuration.ts y config.module.ts">
+      <option name="closed" value="true" />
+      <created>1763093680031</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1763093680031</updated>
+    </task>
+    <task id="LOCAL-00004" summary="feat: Configuracion de typeorm en carpeta con su typeorm.config.ts">
+      <option name="closed" value="true" />
+      <created>1763127633938</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1763127633938</updated>
+    </task>
+    <task id="LOCAL-00005" summary="fixed: Arreglo de typeorm.config.ts">
+      <option name="closed" value="true" />
+      <created>1763129102183</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1763129102183</updated>
+    </task>
+    <task id="LOCAL-00006" summary="fixed: creacion entidad y módulo de users">
+      <option name="closed" value="true" />
+      <created>1763444662235</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1763444662236</updated>
+    </task>
+    <task id="LOCAL-00007" summary="feat: creacion de entidades y modulos">
+      <option name="closed" value="true" />
+      <created>1763446479183</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1763446479183</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: creacion migracion y seed, instalacion de path y modificacion de nombres">
+      <option name="closed" value="true" />
+      <created>1763448632266</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1763448632266</updated>
+    </task>
+    <task id="LOCAL-00009" summary="feat: creacion de migracion y seeders de todas las entidades">
+      <option name="closed" value="true" />
+      <created>1763450059631</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1763450059631</updated>
+    </task>
+    <task id="LOCAL-00010" summary="fix: correccion de errores">
+      <option name="closed" value="true" />
+      <created>1763530028189</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1763530028189</updated>
+    </task>
+    <task id="LOCAL-00011" summary="feat: archivo de exportacion postman">
+      <option name="closed" value="true" />
+      <created>1763530080075</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1763530080075</updated>
+    </task>
+    <task id="LOCAL-00012" summary="feat: elaboracion de los archivos del common como son los middlewares, filters guards y interceptors">
+      <option name="closed" value="true" />
+      <created>1763531339192</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1763531339192</updated>
+    </task>
+    <task id="LOCAL-00013" summary="feat: instalacion de jwt y creacion de archivos">
+      <option name="closed" value="true" />
+      <created>1763534094740</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1763534094740</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main-Luan" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="creacion de main" />
+    <MESSAGE value="creacion de proyecto" />
+    <MESSAGE value="creacion de carpeta configuration.ts y config.module.ts" />
+    <MESSAGE value="feat: Configuracion de typeorm en carpeta con su typeorm.config.ts" />
+    <MESSAGE value="fixed: Arreglo de typeorm.config.ts" />
+    <MESSAGE value="fixed: creacion entidad y módulo de users" />
+    <MESSAGE value="feat: creacion de entidades y modulos" />
+    <MESSAGE value="feat: creacion migracion y seed, instalacion de path y modificacion de nombres" />
+    <MESSAGE value="feat: creacion de migracion y seeders de todas las entidades" />
+    <MESSAGE value="fix: correccion de errores" />
+    <MESSAGE value="feat: archivo de exportacion postman" />
+    <MESSAGE value="feat: elaboracion de los archivos del common como son los middlewares, filters guards y interceptors" />
+    <MESSAGE value="feat: instalacion de jwt y creacion de archivos" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: instalacion de jwt y creacion de archivos" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
